@@ -1,0 +1,10 @@
+UFV Arinos - App Android instalavel (PWA)
+
+1. Publique TODOS os arquivos desta pasta juntos em um servidor HTTPS (ex.: GitHub Pages, hospedagem interna).
+2. Abra o endereco HTTPS no Chrome do Android.
+3. Menu de tres pontos > Instalar app / Adicionar a tela inicial.
+4. Abra o app uma vez com internet para armazenar a base offline.
+5. Permita o acesso a camera. O leitor usa BarcodeDetector e depende de suporte do Chrome/dispositivo.
+6. A busca manual funciona offline apos instalacao.
+
+AVISOS: Nao e APK. O arquivo index.html aberto diretamente nao instala como PWA nem libera camera de forma confiavel. Validar as associacoes da planilha antes de uso operacional critico.
